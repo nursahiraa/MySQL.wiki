@@ -6,6 +6,7 @@ zsh: command not found: mysql
 % alias mysql=/usr/local/mysql/bin/mysql
 % mysql
 ERROR 1045 (28000): Access denied for user 'user1'@'localhost' (using password: NO)
+
 % mysql --user=root -p
 Enter password: 
 
