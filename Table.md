@@ -11,3 +11,8 @@ AdultsOnly VARCHAR(5),
 PRIMARY KEY (ClassID)
 );
 ```
+
+## Drop table
+```
+DROP TABLE table_name;
+```
