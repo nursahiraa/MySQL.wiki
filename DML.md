@@ -10,7 +10,13 @@ VALUES ('DAY01', 'Yoga beginners', '2016-01-12', '11:00', '5', 'TRUE');
 select * from class;
 ```
 
-##Add New Data 
+## Shows Certain Results 
+```sql
+SELECT MemberID, MemberGivenName FROM IntecDB.Member
+where MemberID = "0009";
+```
+
+## Add New Data 
 ```sql
 update Class set email=null WHERE ClassID='DAY01';
 ```
@@ -19,4 +25,5 @@ update Class set email=null WHERE ClassID='DAY01';
 ```sql
 DELETE FROM Class WHERE ClassID='DAY16';
 ```
+
 
