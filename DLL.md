@@ -17,6 +17,11 @@ PRIMARY KEY (ClassID)
 DROP TABLE table_name;
 ```
 
+## Shows The Table Structure In Table 
+```sql
+desc Customers;
+``` 
+
 ## Alter Table 
 ```sql
 ALTER TABLE Class
