@@ -13,6 +13,12 @@ PRIMARY KEY (ClassID)
 ```
 
 ## Drop table
-```
+```sql
 DROP TABLE table_name;
+```
+
+## Alter Table 
+```sql
+ALTER TABLE Class
+ADD email VARCHAR (30);
 ```
