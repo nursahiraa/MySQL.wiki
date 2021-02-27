@@ -10,4 +10,13 @@ VALUES ('DAY01', 'Yoga beginners', '2016-01-12', '11:00', '5', 'TRUE');
 select * from class;
 ```
 
-##
+##Add New Data 
+```sql
+update Class set email=null WHERE ClassID='DAY01';
+```
+
+## Delete Data 
+```sql
+DELETE FROM Class WHERE ClassID='DAY16';
+```
+
